@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">我的作品集</a>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#portfolio">作品展示</a></li>
+                <li><a href="#about">关于我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主页横幅区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>你好，我是<span>李可艺</span></h1>
+            <p>这是我的个人作品集</p>
+            <a href="#portfolio" class="btn">查看我的作品</a>
+        </div>
+    </section>
+
+    <!-- PDF作品展示区 -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>我的作品展示</h2>
+            <p>以下是我的一份作品文档：</p>
+            
+            <!-- 方法一：使用embed标签嵌入PDF（推荐，最简单） -->
+            <!-- <div class="pdf-container">
+                <embed src="documents/LKY_2025_works.pdf" type="application/pdf" width="100%" height="600px">
+            </div> -->
+
+            <!-- 方法二：使用object标签（提供备选方案） -->
+
+            <!-- <div class="pdf-container">
+                <object data="documents/LKY_2025_works.pdf" type="application/pdf" width="100%" height="600px">
+                    <p>您的浏览器不支持PDF预览，请<a href="documents/LKY_2025_works.pdf">点击此处下载</a>查看。</p>
+                </object>
+            </div> -->
+
+
+            <!-- 方法三：使用iframe标签 -->
+            
+            <!-- <div class="pdf-container">
+                <iframe src="documents/LKY_2025_works.pdf" width="100%" height="600px" style="border: none;">
+                    您的浏览器不支持IFrame，请<a href="documents/LKY_2025_works.pdf">下载PDF文件</a>。
+                </iframe>
+            </div> -->
+
+            <!-- 移除或调整导航栏等其他可能遮挡PDF的元素 -->
+            <embed class="pdf-container" src="documents/LKY_2025_works.pdf" type="application/pdf">
+           
+        </div>
+    </section>
+
+    <!-- 关于我部分 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>关于我</h2>
+            <p>我是一名专注于叙事性插画的资深插画师，插画风格色彩明快，充满童趣，尤其擅长清新可爱治愈
+            风。擅长为出版物、儿童品牌、TVC及科技公司创作富有故事性的插画。致力于通过独特的视觉语
+            言，帮助品牌与用户建立情感连接。毕业于一本公共艺术设计专业，有着对视觉趋势的敏锐洞察力。
+            同时精通排版、修图、设计icon、logo、字体等平面设计。目前正寻求与注重创意和叙事性的团队进
+            行长期合作。欢迎浏览我的作品集。拥有三年TVC经验，主导及参与LEGO、FILA、
+            LULULEMON、可口可乐、阿尔卑斯、蒙牛、等知名品牌的项目，为其创造系列插画，作品应用于
+            品牌官网、微信公众号、小红书、抖音、线下门店，广受好评，并其中与LEGO、FILA、
+            LULULEMOM、可口可乐保持长期合作。绘制的分镜让FILA高尔夫系列收获8K播放量，帮助公司拿
+            下FILA山猫鞋的项目合作。拥有两年的插画包装及IP设计经验，为海底捞设计主KV及海报和IP，并
+            达成年度合作。有着20年的绘画艺术功底。大学毕设《枣》被校图书馆收藏，同期选入河北艺术馆
+            巡展。</p>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 我的作品集. 版权所有.</p>
+        </div>
+    </footer>
+</body>
+</html>
